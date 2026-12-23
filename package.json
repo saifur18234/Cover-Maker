@@ -9,9 +9,22 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@heroui/react": "^3.2.9",
+    "@hookform/resolvers": "^7.0.26",
+    "@react-pdf/renderer": "^4.9.2",
+    "better-auth": "^1.7.31",
+    "cloudinary": "^2.12.0",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.96.0",
+    "mongodb": "^7.10.1",
+    "mongoose": "^9.13.6",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-hook-form": "^7.94.0",
+    "react-hot-toast": "^2.6.1",
+    "resend": "^6.51.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
